@@ -2,8 +2,8 @@
 <package xmlns="http://www.idpf.org/2007/opf" xmlns:epub="http://www.idpf.org/2007/ops" dir="ltr" prefix="se: https://standardebooks.org/vocab/1.0" unique-identifier="uid" version="3.0" xml:lang="en-US">
 	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 		<dc:identifier id="uid">https://standardebooks.org/ebooks/miguel-de-unamuno/the-tragic-sense-of-life/j-e-crawford-flitch</dc:identifier>
-		<dc:date>1900-01-01T00:00:00Z</dc:date>
-		<meta property="dcterms:modified">2026-05-26T00:00:00Z</meta>
+		<dc:date>2026-05-26T02:46:26Z</dc:date>
+		<meta property="dcterms:modified">2026-05-26T02:46:26Z</meta>
 		<dc:rights>The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).</dc:rights>
 		<dc:publisher id="publisher">Standard Ebooks</dc:publisher>
 		<meta property="file-as" refines="#publisher">Standard Ebooks</meta>
@@ -38,38 +38,36 @@
 		<dc:subject id="subject-3">Tragic, The -- Religious aspects -- Christianity</dc:subject>
 		<meta property="authority" refines="#subject-3">LCHS</meta>
 		<meta property="term" refines="#subject-3">sh2010116882</meta>
-		<meta property="se:subject">TAG</meta>
+		<meta property="se:subject">Philosophy</meta>
 		<dc:description id="description">Miguel de Unamuno contends that the irreconcilable conflict between reason, which denies personal immortality, and the human will, which demands it, is the tragic foundation of all authentic life.</dc:description>
 		<meta id="long-description" property="se:long-description" refines="#description">
-			&lt;p&gt;Miguel de Unamuno begins from a deceptively simple premise: philosophy must start not with abstract "Man" but with the concrete man of flesh and bone—the person who is born, suffers, and above all does not want to die. From this foundation he builds an extended meditation on the hunger for immortality and the reason that thwarts it. Reason tells us that personal survival after death is impossible; the will refuses to accept that verdict. The anguish between these two irreconcilable truths is what Unamuno calls the tragic sense of life.&lt;/p&gt;
+			&lt;p&gt;Miguel de &lt;a href="https://standardebooks.org/ebooks/miguel-de-unamuno"&gt;Unamuno&lt;/a&gt; begins from a deceptively simple premise: philosophy must start not with abstract “Man” but with the concrete man of flesh and bone—the person who is born, suffers, and above all does not want to die. From this foundation he builds an extended meditation on the hunger for immortality and the reason that thwarts it. Reason tells us that personal survival after death is impossible; the will refuses to accept that verdict. The anguish between these two irreconcilable truths is what Unamuno calls the tragic sense of life.&lt;/p&gt;
 			&lt;p&gt;Moving through philosophy, theology, and literature—from Spinoza and Kant to William James and the Spanish mystics—Unamuno refuses both the comfort of dogmatic faith and the cold consolation of rationalism. He insists that honest living requires dwelling in the uncertainty itself, that the conflict must be felt rather than resolved. Virtue, he argues, is not founded on doctrine but on the passionate desire to deserve immortality, to act so as to make oneself irreplaceable.&lt;/p&gt;
 			&lt;p&gt;In the closing chapters he turns to Don Quixote as the emblem of his vision: a knight who knows his quest is impossible yet rides out anyway, whose absurdity becomes a kind of heroism. It is this quixotic attitude—striving without hope of victory—that Unamuno offers as the only authentic response to the human condition.&lt;/p&gt;
-			&lt;p&gt;First published in Spanish in 1912 as &lt;i epub:type="se:name.publication.book"&gt;Del sentimiento trágico de la vida&lt;/i&gt;, this translation by &lt;abbr epub:type="z3998:given-name"&gt;J. E.&lt;/abbr&gt; Crawford Flitch was prepared in close collaboration with the author and published in 1921.&lt;/p&gt;
+			&lt;p&gt;First published in Spanish in 1912 as &lt;i&gt;Del sentimiento trágico de la vida&lt;/i&gt;, this translation by &lt;abbr&gt;J. E.&lt;/abbr&gt; Crawford Flitch was prepared in close collaboration with the author and published in 1921.&lt;/p&gt;
 		</meta>
 		<dc:language>en-GB</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/14636</dc:source>
 		<dc:source>https://archive.org/details/tragicsenseoflif00unam</dc:source>
-		<meta property="se:production-notes">PRODUCTION_NOTES</meta>
-		<meta property="se:word-count">WORD_COUNT</meta>
-		<meta property="se:reading-ease.flesch">READING_EASE</meta>
+		<meta property="se:word-count">117614</meta>
+		<meta property="se:reading-ease.flesch">53.04</meta>
 		<meta property="se:url.encyclopedia.wikipedia">https://en.wikipedia.org/wiki/The_Tragic_Sense_of_Life</meta>
 		<meta property="se:url.vcs.github">https://github.com/standardebooks/miguel-de-unamuno_the-tragic-sense-of-life_j-e-crawford-flitch</meta>
 		<dc:creator id="author">Miguel de Unamuno</dc:creator>
 		<meta property="file-as" refines="#author">Unamuno, Miguel de</meta>
-		<meta property="se:name.person.full-name" refines="#author">CONTRIBUTOR_FULL_NAME</meta>
+		<meta property="se:name.person.full-name" refines="#author">Miguel de Unamuno y Jugo</meta>
 		<meta property="se:url.encyclopedia.wikipedia" refines="#author">https://en.wikipedia.org/wiki/Miguel_de_Unamuno</meta>
 		<meta property="se:url.authority.nacoaf" refines="#author">http://id.loc.gov/authorities/names/n79060833</meta>
 		<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
 		<dc:contributor id="translator">J. E. Crawford Flitch</dc:contributor>
 		<meta property="file-as" refines="#translator">Flitch, J. E. Crawford</meta>
-		<meta property="se:name.person.full-name" refines="#translator">CONTRIBUTOR_FULL_NAME</meta>
-		<meta property="se:url.encyclopedia.wikipedia" refines="#translator">CONTRIBUTOR_WIKI_URL</meta>
-		<meta property="se:url.authority.nacoaf" refines="#translator">CONTRIBUTOR_NACOAF_URI</meta>
+		<meta property="se:name.person.full-name" refines="#translator">John Ernest Crawford Flitch</meta>
+		<meta property="se:url.authority.nacoaf" refines="#translator">http://id.loc.gov/authorities/names/n90640985</meta>
 		<meta property="role" refines="#translator" scheme="marc:relators">trl</meta>
 		<dc:contributor id="artist">Boris Anisfeld</dc:contributor>
-		<meta property="file-as" refines="#artist">COVER_ARTIST_SORT</meta>
-		<meta property="se:url.encyclopedia.wikipedia" refines="#artist">COVER_ARTIST_WIKI_URL</meta>
-		<meta property="se:url.authority.nacoaf" refines="#artist">COVER_ARTIST_NACOAF_URI</meta>
+		<meta property="file-as" refines="#artist">Anisfeld, Boris</meta>
+		<meta property="se:url.encyclopedia.wikipedia" refines="#artist">https://en.wikipedia.org/wiki/Boris_Anisfeld</meta>
+		<meta property="se:url.authority.nacoaf" refines="#artist">http://id.loc.gov/authorities/names/n86825377</meta>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
 		<dc:contributor id="transcriber-1">David Starner</dc:contributor>
 		<meta property="file-as" refines="#transcriber-1">Starner, David</meta>
@@ -81,9 +79,9 @@
 		<meta property="file-as" refines="#transcriber-3">Distributed Proofreaders</meta>
 		<meta property="se:url.homepage" refines="#transcriber-3">https://www.pgdp.net/</meta>
 		<meta property="role" refines="#transcriber-3" scheme="marc:relators">trc</meta>
-		<dc:contributor id="producer-1">PRODUCER_NAME</dc:contributor>
-		<meta property="file-as" refines="#producer-1">PRODUCER_SORT</meta>
-		<meta property="se:url.homepage" refines="#producer-1">PRODUCER_URL</meta>
+		<dc:contributor id="producer-1">saltymouse</dc:contributor>
+		<meta property="file-as" refines="#producer-1">saltymouse</meta>
+		<meta property="se:url.homepage" refines="#producer-1">https://github.com/saltymouse</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">bkp</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">blw</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">cov</meta>
