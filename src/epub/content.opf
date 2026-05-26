@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="se: https://standardebooks.org/vocab/1.0" unique-identifier="uid" version="3.0" xml:lang="en-US">
+<package xmlns="http://www.idpf.org/2007/opf" xmlns:epub="http://www.idpf.org/2007/ops" dir="ltr" prefix="se: https://standardebooks.org/vocab/1.0" unique-identifier="uid" version="3.0" xml:lang="en-US">
 	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 		<dc:identifier id="uid">https://standardebooks.org/ebooks/miguel-de-unamuno/the-tragic-sense-of-life/j-e-crawford-flitch</dc:identifier>
 		<dc:date>1900-01-01T00:00:00Z</dc:date>
-		<meta property="dcterms:modified">1900-01-01T00:00:00Z</meta>
+		<meta property="dcterms:modified">2026-05-26T00:00:00Z</meta>
 		<dc:rights>The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).</dc:rights>
 		<dc:publisher id="publisher">Standard Ebooks</dc:publisher>
 		<meta property="file-as" refines="#publisher">Standard Ebooks</meta>
@@ -29,7 +29,7 @@
 		<meta property="schema:accessibilitySummary">This publication conforms to WCAG 2.2 Level AA.</meta>
 		<dc:title id="title">The Tragic Sense of Life</dc:title>
 		<meta property="file-as" refines="#title">Tragic Sense of Life, The</meta>
-		<dc:subject id="subject-1">Faith and reason -- Christianity</dc:subject>
+		<dc:subject id="subject-1">Philosophy</dc:subject>
 		<meta property="authority" refines="#subject-1">LCHS</meta>
 		<meta property="term" refines="#subject-1">sh2008103485</meta>
 		<dc:subject id="subject-2">Immortality -- Christianity</dc:subject>
@@ -39,13 +39,16 @@
 		<meta property="authority" refines="#subject-3">LCHS</meta>
 		<meta property="term" refines="#subject-3">sh2010116882</meta>
 		<meta property="se:subject">TAG</meta>
-		<dc:description id="description">DESCRIPTION</dc:description>
+		<dc:description id="description">Miguel de Unamuno contends that the irreconcilable conflict between reason, which denies personal immortality, and the human will, which demands it, is the tragic foundation of all authentic life.</dc:description>
 		<meta id="long-description" property="se:long-description" refines="#description">
-			LONG_DESCRIPTION
+			&lt;p&gt;Miguel de Unamuno begins from a deceptively simple premise: philosophy must start not with abstract "Man" but with the concrete man of flesh and bone—the person who is born, suffers, and above all does not want to die. From this foundation he builds an extended meditation on the hunger for immortality and the reason that thwarts it. Reason tells us that personal survival after death is impossible; the will refuses to accept that verdict. The anguish between these two irreconcilable truths is what Unamuno calls the tragic sense of life.&lt;/p&gt;
+			&lt;p&gt;Moving through philosophy, theology, and literature—from Spinoza and Kant to William James and the Spanish mystics—Unamuno refuses both the comfort of dogmatic faith and the cold consolation of rationalism. He insists that honest living requires dwelling in the uncertainty itself, that the conflict must be felt rather than resolved. Virtue, he argues, is not founded on doctrine but on the passionate desire to deserve immortality, to act so as to make oneself irreplaceable.&lt;/p&gt;
+			&lt;p&gt;In the closing chapters he turns to Don Quixote as the emblem of his vision: a knight who knows his quest is impossible yet rides out anyway, whose absurdity becomes a kind of heroism. It is this quixotic attitude—striving without hope of victory—that Unamuno offers as the only authentic response to the human condition.&lt;/p&gt;
+			&lt;p&gt;First published in Spanish in 1912 as &lt;i epub:type="se:name.publication.book"&gt;Del sentimiento trágico de la vida&lt;/i&gt;, this translation by &lt;abbr epub:type="z3998:given-name"&gt;J. E.&lt;/abbr&gt; Crawford Flitch was prepared in close collaboration with the author and published in 1921.&lt;/p&gt;
 		</meta>
 		<dc:language>en-GB</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/14636</dc:source>
-		<dc:source>PAGE_SCANS_URL</dc:source>
+		<dc:source>https://archive.org/details/tragicsenseoflif00unam</dc:source>
 		<meta property="se:production-notes">PRODUCTION_NOTES</meta>
 		<meta property="se:word-count">WORD_COUNT</meta>
 		<meta property="se:reading-ease.flesch">READING_EASE</meta>
@@ -63,7 +66,7 @@
 		<meta property="se:url.encyclopedia.wikipedia" refines="#translator">CONTRIBUTOR_WIKI_URL</meta>
 		<meta property="se:url.authority.nacoaf" refines="#translator">CONTRIBUTOR_NACOAF_URI</meta>
 		<meta property="role" refines="#translator" scheme="marc:relators">trl</meta>
-		<dc:contributor id="artist">COVER_ARTIST_NAME</dc:contributor>
+		<dc:contributor id="artist">Boris Anisfeld</dc:contributor>
 		<meta property="file-as" refines="#artist">COVER_ARTIST_SORT</meta>
 		<meta property="se:url.encyclopedia.wikipedia" refines="#artist">COVER_ARTIST_WIKI_URL</meta>
 		<meta property="se:url.authority.nacoaf" refines="#artist">COVER_ARTIST_NACOAF_URI</meta>
